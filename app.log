@@ -1,0 +1,13 @@
+2026-02-04 20:31:01,710 | INFO | Logger initialized
+2026-02-04 20:31:02,852 | INFO | Connected to Binance Futures Testnet
+2026-02-04 20:31:02,853 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.01, Price=None
+2026-02-04 20:31:04,504 | INFO | Order successful: {}
+2026-02-04 20:31:36,882 | INFO | Logger initialized
+2026-02-04 20:31:37,738 | INFO | Connected to Binance Futures Testnet
+2026-02-04 20:31:37,739 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.01, Price=None
+2026-02-04 20:31:39,668 | INFO | Order successful: {}
+2026-02-04 20:41:30,319 | INFO | Logger initialized
+2026-02-04 20:41:31,238 | INFO | Connected to Binance Futures Testnet
+2026-02-04 20:41:31,240 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.01, Price=None
+2026-02-04 20:41:34,050 | INFO | Order successful: {}
+2026-02-04 20:43:46,918 | INFO | Logger initialized
